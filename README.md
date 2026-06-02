@@ -5,17 +5,17 @@ priority prediction, and recommended actions.
 
 ## Architecture
 User Complaint
-      ↓
+     ->
 TF-IDF Search
-      ↓
+     ->
 Semantic Search
-      ↓
+     ->
 FAISS
-      ↓
+     ->
 Hybrid Retrieval
-      ↓
+     ->
 Gemini
-      ↓
+     ->
 Classification
 
 ## Tech Stack
@@ -24,5 +24,5 @@ Pandas,
 Scikit-learn, 
 Sentence Transformers, 
 FAISS, 
-Gemini API, 
+Gemini API, and
 Streamlit
