@@ -1,0 +1,101 @@
+complaint,category,priority
+Payment deducted but order not confirmed,Payment Issue,High
+Refund not received after cancellation,Payment Issue,High
+Double charged for my purchase,Payment Issue,High
+Payment successful but order missing,Payment Issue,High
+Money deducted but transaction failed,Payment Issue,High
+Unable to complete payment using UPI,Payment Issue,Medium
+Credit card payment declined unexpectedly,Payment Issue,Medium
+Refund amount incorrect,Payment Issue,Medium
+Payment gateway timed out,Payment Issue,Medium
+Charged extra fees during checkout,Payment Issue,Low
+Order delivery delayed by 10 days,Shipping Issue,Medium
+Package has not arrived yet,Shipping Issue,Medium
+Tracking status has not changed for a week,Shipping Issue,Low
+Courier marked delivered but package missing,Shipping Issue,High
+Shipment stuck in transit,Shipping Issue,Medium
+Received order very late,Shipping Issue,Medium
+Delivery address was ignored,Shipping Issue,High
+Package delivered to wrong address,Shipping Issue,High
+Tracking link not working,Shipping Issue,Low
+Delivery partner unreachable,Shipping Issue,Low
+Received wrong product instead of ordered item,Order Issue,High
+Missing items in the delivered package,Order Issue,High
+Received damaged product,Order Issue,High
+Product color different from order,Order Issue,Medium
+Product size incorrect,Order Issue,Medium
+Duplicate item received,Order Issue,Medium
+Order cancelled without notice,Order Issue,High
+Partial order delivered,Order Issue,High
+Incorrect quantity delivered,Order Issue,Medium
+Gift item missing from package,Order Issue,Low
+Unable to login to my account,Account Issue,Medium
+Password reset link not working,Account Issue,Medium
+Account locked without reason,Account Issue,High
+OTP not received,Account Issue,High
+Unable to update profile details,Account Issue,Low
+Email verification failed,Account Issue,Medium
+Two-factor authentication not working,Account Issue,High
+Account suspended unexpectedly,Account Issue,High
+Username not recognized,Account Issue,Medium
+Login session expires immediately,Account Issue,Low
+Customer support not responding,Support Issue,Medium
+Support ticket open for two weeks,Support Issue,Medium
+Chat support disconnected repeatedly,Support Issue,Low
+Agent provided incorrect information,Support Issue,Medium
+No response to email inquiry,Support Issue,Medium
+Support representative was rude,Support Issue,Low
+Issue unresolved after multiple contacts,Support Issue,High
+Call center unreachable,Support Issue,Medium
+Support case closed without resolution,Support Issue,High
+Long waiting time for support,Support Issue,Low
+Product stopped working after one day,Product Defect,High
+Device overheats during usage,Product Defect,High
+Battery drains quickly,Product Defect,Medium
+Screen has dead pixels,Product Defect,Medium
+Speaker not functioning properly,Product Defect,Medium
+Product arrived defective,Product Defect,High
+Device restarts automatically,Product Defect,High
+Touchscreen unresponsive,Product Defect,High
+Charging port loose,Product Defect,Medium
+Camera quality poor due to defect,Product Defect,Low
+Warranty claim rejected unfairly,Warranty Issue,High
+Repair service taking too long,Warranty Issue,Medium
+Replacement request not processed,Warranty Issue,High
+Warranty terms unclear,Warranty Issue,Low
+Warranty expired too early,Warranty Issue,Medium
+Claim status not updated,Warranty Issue,Medium
+Replacement product delayed,Warranty Issue,Medium
+Repair center not responding,Warranty Issue,Medium
+Warranty registration failed,Warranty Issue,Low
+Warranty coverage denied incorrectly,Warranty Issue,High
+Subscription renewed without consent,Subscription Issue,High
+Unable to cancel subscription,Subscription Issue,High
+Charged after cancellation,Subscription Issue,High
+Subscription benefits not activated,Subscription Issue,Medium
+Wrong subscription plan activated,Subscription Issue,Medium
+Auto-renewal disabled but charged,Subscription Issue,High
+Subscription payment failed,Subscription Issue,Medium
+Premium features unavailable,Subscription Issue,Medium
+Plan upgrade not reflected,Subscription Issue,Low
+Duplicate subscription charges,Subscription Issue,High
+Discount code not working,Promotion Issue,Low
+Cashback not credited,Promotion Issue,Medium
+Offer expired before checkout,Promotion Issue,Low
+Promotional reward not received,Promotion Issue,Medium
+Referral bonus missing,Promotion Issue,Medium
+Coupon applied but discount missing,Promotion Issue,Medium
+Reward points disappeared,Promotion Issue,Medium
+Festival offer unavailable,Promotion Issue,Low
+Cashback amount incorrect,Promotion Issue,Low
+Loyalty reward not added,Promotion Issue,Low
+App crashes during checkout,Technical Issue,High
+Website loading very slowly,Technical Issue,Medium
+Error while placing order,Technical Issue,High
+Unable to upload documents,Technical Issue,Medium
+Application freezes frequently,Technical Issue,High
+Internal server error displayed,Technical Issue,High
+Checkout button not working,Technical Issue,High
+Search functionality broken,Technical Issue,Medium
+Mobile app not opening,Technical Issue,High
+Unexpected logout from application,Technical Issue,Medium
