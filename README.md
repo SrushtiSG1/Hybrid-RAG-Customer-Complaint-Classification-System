@@ -19,10 +19,10 @@ Gemini
 Classification
 
 ## Tech Stack
-Python
-Pandas
-Scikit-learn
-Sentence Transformers
-FAISS
-Gemini API
+Python, 
+Pandas, 
+Scikit-learn, 
+Sentence Transformers, 
+FAISS, 
+Gemini API, 
 Streamlit
